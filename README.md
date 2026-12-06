@@ -8,7 +8,7 @@ Throughout this project, I used Python to clean and prepare the data, SQL to ans
 
 ## Dashboard Preview
 ![Video Game Sales Dashboard](Video%20Game%20Sales%20Overview.png)
-[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/matthew.choi1849/viz/VideoGameSalesDashboard_17965204082730/VideoGameSalesOverview)
+  [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/matthew.choi1849/viz/VideoGameSalesDashboard_17965204082730/VideoGameSalesOverview)
 
 
 ## Tools & Technologies
