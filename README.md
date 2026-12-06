@@ -122,7 +122,36 @@ This project helped me gain hands-on experience with the data analytics process,
 It also helped me understand the importance of checking data quality, validating results across different tools, and recognizing the limitations of a dataset before drawing conclusions.
 
 ## Data Source
+- Dataset: VGChartz Video Game Sales (2024)
+- Provider: Maven Analytics Data Playground
+- Original Source: Kaggle (ASANICZKA)
+- Listed License: ODC-BY
+- [Download Dataset](https://mavenanalytics.io/data-playground/video-game-sales)
+  
+## How to Run This Project
 
+1. Clone this repository.
+2. Download the original video game sales dataset.
+3. Create a folder named `data` in the project directory.
+4. Place `vgchartz-2024.csv` inside the data folder.
+5. Install the required Python library:
+
+       python -m pip install pandas
+
+6. Explore and clean the dataset:
+
+       python python/data_exploration.py
+       python python/data_cleaning.py
+
+7. Create the SQLite database:
+
+       python python/create_database.py
+
+8. Run the SQL analysis:
+
+       sqlite3 -header -column data/video_game_sales.db < sql/sales_analysis.sql
+
+9. Review the dashboard preview in this repository.
 VGChartz Video Game Sales Dataset (2024)
 
 ## Author
