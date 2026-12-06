@@ -7,7 +7,7 @@ I created this project to better understand the video game industry through hist
 Throughout this project, I used Python to clean and prepare the data, SQL to answer business-related questions, and Tableau to create an interactive dashboard that presents my findings.
 
 ## Dashboard Preview
-[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/matthew.choi1849/viz/VideoGameSalesDashboard_17965204082730/VideoGameSalesOverview)
+[View Interactive Tableau Dashboard] ![Video Game Sales Dashboard](Video%20Game%20Sales%20Overview.png)(https://public.tableau.com/app/profile/matthew.choi1849/viz/VideoGameSalesDashboard_17965204082730/VideoGameSalesOverview)
 
 
 ## Tools & Technologies
