@@ -136,8 +136,8 @@ It also helped me understand the importance of checking data quality, validating
 4. Place `vgchartz-2024.csv` inside the data folder.
 5. Install the required Python library:
 
-       python -m pip install pandas
-
+  python -m pip install -r requirements.txt
+  
 6. Explore and clean the dataset:
 
        python python/data_exploration.py
